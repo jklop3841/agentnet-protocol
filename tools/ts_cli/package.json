@@ -1,0 +1,12 @@
+{
+  "name": "@agentnet/cli-ts",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agentnet": "agentnet.mjs"
+  },
+  "scripts": {
+    "build-sdk": "pnpm --dir ../../sdk/ts run build"
+  }
+}

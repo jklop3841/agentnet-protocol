@@ -1,0 +1,21 @@
+{
+  "anchor_version": "core_anchor_v1",
+  "protocol": "AIP",
+  "protocol_version": "0.1",
+  "hash_alg": "sha-256",
+  "signature_alg": "ed25519",
+  "canonicalization": "RFC8785-JCS",
+  "core_fields": [
+    "protocol_version",
+    "intent_id",
+    "issuer",
+    "timestamp",
+    "payload",
+    "security",
+    "extensions"
+  ],
+  "core_payload_fields": [
+    "notes"
+  ],
+  "extension_container": "extensions"
+}

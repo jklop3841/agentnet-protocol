@@ -1,0 +1,16 @@
+{
+  "protocol_version": "0.1",
+  "intent_id": "intent-demo-template-001",
+  "issuer": "did:key:z6Mktestissuer",
+  "timestamp": "2026-02-13T15:00:00Z",
+  "payload": {
+    "notes": [
+      "template intent note"
+    ],
+    "task": "demo roundtrip"
+  },
+  "security": {
+    "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+  },
+  "extensions": {}
+}

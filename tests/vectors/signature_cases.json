@@ -1,0 +1,644 @@
+{
+  "cases": [
+    {
+      "id": "sig-pos-01",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-001",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:01:00Z",
+        "payload": {
+          "notes": [
+            "note-1",
+            "immutable"
+          ],
+          "value": 1,
+          "unicode": "你好-🙂"
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "public_key_hex": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+      "expected_canon_hash": "6dfec66f95a17e46e0e7961c71d9127ab35f45b1b09673acb9a1aee50fe60cb2",
+      "expected_signature_base64url": "TG24_tIptLziNBgAYbfoOQ_19p-1glztPo0t2hTnAQuHNuRqU73AEQb1PuEe6rtSuHOMLvrFD0WZTR9wX7V1BQ"
+    },
+    {
+      "id": "sig-pos-02",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-002",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:02:00Z",
+        "payload": {
+          "notes": [
+            "note-2",
+            "immutable"
+          ],
+          "value": 2,
+          "numbers": [
+            0,
+            -0.0,
+            1250.0,
+            1.0
+          ]
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 2
+          }
+        }
+      },
+      "seed_hex": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "public_key_hex": "712651f450ba05b63898b99ef5f7ba45632e8e2527f7f715cd671ec4024cc51e",
+      "expected_canon_hash": "2b7bede44112125cd524e315c1e9e02cb718a4484636769b9387d18807e33070",
+      "expected_signature_base64url": "TnbEFYlXP9MdNeKe40NB36xH50JU3ZozOdmrPjwGjdrrwsmxs4wpqB35uB8s9qHwKoLI4bvuqZncfjitIRo_Dg"
+    },
+    {
+      "id": "sig-pos-03",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-003",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:03:00Z",
+        "payload": {
+          "notes": [
+            "note-3",
+            "immutable"
+          ],
+          "value": 3,
+          "empty_arr": [],
+          "empty_obj": {}
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 0
+          }
+        }
+      },
+      "seed_hex": "0101010101010101010101010101010101010101010101010101010101010101",
+      "public_key_hex": "8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+      "expected_canon_hash": "88f645f49eb9670610aee9c7f6f6e8a833076efb389028f1fa6b778553fabcd0",
+      "expected_signature_base64url": "luXyc-H_cUP1A-8x60FRbM3FKnYDYO2qhtczRyLEUJD2Tg1uwsZxY2wIuXMGF-gmrYoVIQG08xjcEzhlNp6lDg"
+    },
+    {
+      "id": "sig-pos-04",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-004",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:04:00Z",
+        "payload": {
+          "notes": [
+            "note-4",
+            "immutable"
+          ],
+          "value": 4,
+          "nested": {
+            "b": [
+              3,
+              2,
+              1
+            ],
+            "a": {
+              "z": false,
+              "x": null
+            }
+          }
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "seed_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "public_key_hex": "76a1592044a6e4f511265bca73a604d90b0529d1df602be30a19a9257660d1f5",
+      "expected_canon_hash": "f1f7fbc84b6c328b4037ca6e5c7d183a7617d598a6bd05097cb284890d2580b6",
+      "expected_signature_base64url": "o2rnccgfpFUtYHFyfWTEwx1Gd0b8QNxv3x6AZfihbC_AqQZhHFheFWcXIvyjNdktk6YWJAUl70anUha3zyaSCA"
+    },
+    {
+      "id": "sig-pos-05",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-005",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:05:00Z",
+        "payload": {
+          "notes": [
+            "note-5",
+            "immutable"
+          ],
+          "value": 5
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 2
+          }
+        }
+      },
+      "seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "public_key_hex": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+      "expected_canon_hash": "8380936a3ceb46aa6358522dc7469f48d29b74b732ab10058d0035810390ea86",
+      "expected_signature_base64url": "utLO7eLj9sdVK3uX0sF0CnhzE_xXoWzuYl7TaCPV287g8CoWRIQqxwKrerSYbZ7NHHrXr3KfqnjoWOfcohVGCg"
+    },
+    {
+      "id": "sig-pos-06",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-006",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:06:00Z",
+        "payload": {
+          "notes": [
+            "note-6",
+            "immutable"
+          ],
+          "value": 6,
+          "unicode": "你好-🙂"
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 0
+          }
+        }
+      },
+      "seed_hex": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "public_key_hex": "712651f450ba05b63898b99ef5f7ba45632e8e2527f7f715cd671ec4024cc51e",
+      "expected_canon_hash": "ad2fe1dfff5620f2db1f7c06f4a4dd53f5cd23066fd4997b4560220a4c066e82",
+      "expected_signature_base64url": "bxuQV6t6834HRuUaS3H4nf9RAsqPFQsnWOlrPMszmUqP83KvNe-0X0DIKnIBIral9DAkmtjzhH2HGkThYtRJCA"
+    },
+    {
+      "id": "sig-pos-07",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-007",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:07:00Z",
+        "payload": {
+          "notes": [
+            "note-7",
+            "immutable"
+          ],
+          "value": 7,
+          "numbers": [
+            0,
+            -0.0,
+            1250.0,
+            1.0
+          ]
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "seed_hex": "0101010101010101010101010101010101010101010101010101010101010101",
+      "public_key_hex": "8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+      "expected_canon_hash": "ce76c5e51a123b8767e2000c41493157d8afaabaefeea520ed45a5c48baef82a",
+      "expected_signature_base64url": "hKWsoNSOLPaInYxlZsuWCzCsoofhq_oANLilOEfQoOM7XOiECQV_0di53-0OQ6lTo3EboDQ5W1u1a8e88cC-DQ"
+    },
+    {
+      "id": "sig-pos-08",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-008",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:08:00Z",
+        "payload": {
+          "notes": [
+            "note-8",
+            "immutable"
+          ],
+          "value": 8,
+          "empty_arr": [],
+          "empty_obj": {}
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 2
+          }
+        }
+      },
+      "seed_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "public_key_hex": "76a1592044a6e4f511265bca73a604d90b0529d1df602be30a19a9257660d1f5",
+      "expected_canon_hash": "71ddc6e45dcbea091adb3dcd5e40e1621b79cab43d855cc15034db364caa9373",
+      "expected_signature_base64url": "uN1he3L0kQhp60cZDlAWOT86J1cxITKREsBC7baHQRni2mirr5sz9V4pz5zBzAF7XTnZD6AlWZtDu2OnyxU4BA"
+    },
+    {
+      "id": "sig-pos-09",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-009",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:09:00Z",
+        "payload": {
+          "notes": [
+            "note-9",
+            "immutable"
+          ],
+          "value": 9,
+          "nested": {
+            "b": [
+              3,
+              2,
+              1
+            ],
+            "a": {
+              "z": false,
+              "x": null
+            }
+          }
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 0
+          }
+        }
+      },
+      "seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "public_key_hex": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+      "expected_canon_hash": "b1d5036913b22865d5601c247565f55be8112fec03f3a370cdbd887b0656ba4e",
+      "expected_signature_base64url": "ANbwvL0CHWLy0eZCzMN8cR-5NgVc7lyziShUqnfBeoWbBNK5nXWKH6OqyrQTFxPJciuYXgXEngvtcEEQWu2SCA"
+    },
+    {
+      "id": "sig-pos-10",
+      "kind": "positive",
+      "intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-010",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:10:00Z",
+        "payload": {
+          "notes": [
+            "note-10",
+            "immutable"
+          ],
+          "value": 10
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "seed_hex": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "public_key_hex": "712651f450ba05b63898b99ef5f7ba45632e8e2527f7f715cd671ec4024cc51e",
+      "expected_canon_hash": "7202fd0fa4f8f87da149054d7cce1a0fa05b252294c832d1ddf46ea91aa46692",
+      "expected_signature_base64url": "XAx7ORIiJCvmTXYQOBXrveoTq7QuI4H5LBduzLqnDA434zHA9mqicf9-KwRp_KwWrBXm1vCJYMEcYlHTxN15Ag"
+    },
+    {
+      "id": "sig-neg-01",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-001",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:01:00Z",
+        "payload": {
+          "notes": [
+            "tampered-notes-0",
+            "immutable"
+          ],
+          "value": 1,
+          "unicode": "你好-🙂"
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "public_key_hex": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+      "expected_signature_base64url": "TG24_tIptLziNBgAYbfoOQ_19p-1glztPo0t2hTnAQuHNuRqU73AEQb1PuEe6rtSuHOMLvrFD0WZTR9wX7V1BQ"
+    },
+    {
+      "id": "sig-neg-02",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-002",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-14T00:01:00Z",
+        "payload": {
+          "notes": [
+            "note-2",
+            "immutable"
+          ],
+          "value": 2,
+          "numbers": [
+            0,
+            -0.0,
+            1250.0,
+            1.0
+          ]
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 2
+          }
+        }
+      },
+      "public_key_hex": "712651f450ba05b63898b99ef5f7ba45632e8e2527f7f715cd671ec4024cc51e",
+      "expected_signature_base64url": "TnbEFYlXP9MdNeKe40NB36xH50JU3ZozOdmrPjwGjdrrwsmxs4wpqB35uB8s9qHwKoLI4bvuqZncfjitIRo_Dg"
+    },
+    {
+      "id": "sig-neg-03",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-003",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:03:00Z",
+        "payload": {
+          "notes": [
+            "note-3",
+            "immutable"
+          ],
+          "value": 3,
+          "empty_arr": [],
+          "empty_obj": {}
+        },
+        "security": {
+          "anchor_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 0
+          }
+        }
+      },
+      "public_key_hex": "8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+      "expected_signature_base64url": "luXyc-H_cUP1A-8x60FRbM3FKnYDYO2qhtczRyLEUJD2Tg1uwsZxY2wIuXMGF-gmrYoVIQG08xjcEzhlNp6lDg"
+    },
+    {
+      "id": "sig-neg-04",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-004",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:04:00Z",
+        "payload": {
+          "notes": [
+            "tampered-notes-3",
+            "immutable"
+          ],
+          "value": 4,
+          "nested": {
+            "b": [
+              3,
+              2,
+              1
+            ],
+            "a": {
+              "z": false,
+              "x": null
+            }
+          }
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "public_key_hex": "76a1592044a6e4f511265bca73a604d90b0529d1df602be30a19a9257660d1f5",
+      "expected_signature_base64url": "o2rnccgfpFUtYHFyfWTEwx1Gd0b8QNxv3x6AZfihbC_AqQZhHFheFWcXIvyjNdktk6YWJAUl70anUha3zyaSCA"
+    },
+    {
+      "id": "sig-neg-05",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-005",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-14T00:04:00Z",
+        "payload": {
+          "notes": [
+            "note-5",
+            "immutable"
+          ],
+          "value": 5
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 2
+          }
+        }
+      },
+      "public_key_hex": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+      "expected_signature_base64url": "utLO7eLj9sdVK3uX0sF0CnhzE_xXoWzuYl7TaCPV287g8CoWRIQqxwKrerSYbZ7NHHrXr3KfqnjoWOfcohVGCg"
+    },
+    {
+      "id": "sig-neg-06",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-006",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:06:00Z",
+        "payload": {
+          "notes": [
+            "note-6",
+            "immutable"
+          ],
+          "value": 6,
+          "unicode": "你好-🙂"
+        },
+        "security": {
+          "anchor_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 0
+          }
+        }
+      },
+      "public_key_hex": "712651f450ba05b63898b99ef5f7ba45632e8e2527f7f715cd671ec4024cc51e",
+      "expected_signature_base64url": "bxuQV6t6834HRuUaS3H4nf9RAsqPFQsnWOlrPMszmUqP83KvNe-0X0DIKnIBIral9DAkmtjzhH2HGkThYtRJCA"
+    },
+    {
+      "id": "sig-neg-07",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-007",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:07:00Z",
+        "payload": {
+          "notes": [
+            "tampered-notes-6",
+            "immutable"
+          ],
+          "value": 7,
+          "numbers": [
+            0,
+            -0.0,
+            1250.0,
+            1.0
+          ]
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "public_key_hex": "8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+      "expected_signature_base64url": "hKWsoNSOLPaInYxlZsuWCzCsoofhq_oANLilOEfQoOM7XOiECQV_0di53-0OQ6lTo3EboDQ5W1u1a8e88cC-DQ"
+    },
+    {
+      "id": "sig-neg-08",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-008",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-14T00:07:00Z",
+        "payload": {
+          "notes": [
+            "note-8",
+            "immutable"
+          ],
+          "value": 8,
+          "empty_arr": [],
+          "empty_obj": {}
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 2
+          }
+        }
+      },
+      "public_key_hex": "76a1592044a6e4f511265bca73a604d90b0529d1df602be30a19a9257660d1f5",
+      "expected_signature_base64url": "uN1he3L0kQhp60cZDlAWOT86J1cxITKREsBC7baHQRni2mirr5sz9V4pz5zBzAF7XTnZD6AlWZtDu2OnyxU4BA"
+    },
+    {
+      "id": "sig-neg-09",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-009",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:09:00Z",
+        "payload": {
+          "notes": [
+            "note-9",
+            "immutable"
+          ],
+          "value": 9,
+          "nested": {
+            "b": [
+              3,
+              2,
+              1
+            ],
+            "a": {
+              "z": false,
+              "x": null
+            }
+          }
+        },
+        "security": {
+          "anchor_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 0
+          }
+        }
+      },
+      "public_key_hex": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+      "expected_signature_base64url": "ANbwvL0CHWLy0eZCzMN8cR-5NgVc7lyziShUqnfBeoWbBNK5nXWKH6OqyrQTFxPJciuYXgXEngvtcEEQWu2SCA"
+    },
+    {
+      "id": "sig-neg-10",
+      "kind": "negative",
+      "tampered_intent": {
+        "protocol_version": "0.1",
+        "intent_id": "intent-010",
+        "issuer": "did:key:z6Mktestissuer",
+        "timestamp": "2026-02-13T12:10:00Z",
+        "payload": {
+          "notes": [
+            "tampered-notes-9",
+            "immutable"
+          ],
+          "value": 10
+        },
+        "security": {
+          "anchor_hash": "65f26e73147f6847dc497e91eef3bb39f7b5576839915d5b31a101ad48a6b226"
+        },
+        "extensions": {
+          "trace": {
+            "hop": 1
+          }
+        }
+      },
+      "public_key_hex": "712651f450ba05b63898b99ef5f7ba45632e8e2527f7f715cd671ec4024cc51e",
+      "expected_signature_base64url": "XAx7ORIiJCvmTXYQOBXrveoTq7QuI4H5LBduzLqnDA434zHA9mqicf9-KwRp_KwWrBXm1vCJYMEcYlHTxN15Ag"
+    }
+  ]
+}

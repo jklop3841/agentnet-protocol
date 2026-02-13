@@ -1,0 +1,18 @@
+﻿.venv/
+**/__pycache__/
+.pytest_cache/
+*.pyc
+
+sdk/ts/node_modules/
+sdk/ts/dist/
+
+# demo runtime artifacts
+/demo/three_agent_roundtrip/ledger.jsonl
+/demo/three_agent_roundtrip/intents_by_id.json
+/demo/three_agent_roundtrip/pubkeys_by_did.json
+/demo/three_agent_roundtrip/tmp_cli/
+/demo/three_agent_roundtrip/tmp_py_cli/
+
+# OS/editor
+.DS_Store
+Thumbs.db
